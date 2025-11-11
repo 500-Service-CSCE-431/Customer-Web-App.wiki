@@ -20,7 +20,7 @@ To restore a previous backup:
 *Note:* Backup URLs expire after 10 minutes. Generate a new one when needed.
 
 ## App Rollback (bad deploy)
-heroku rollback -a customer-web-app-fa71930f523c
+heroku rollback -a customer-web-app
 
 ## Disaster Recovery Checklist
 - App shows 500 → check `heroku logs --tail`
