@@ -1,4 +1,4 @@
-# WHIPS Centralized Event Calendar — Wiki
+# WHIPS Event Calendar
 
 Welcome! This wiki contains system/installation docs for WHIPS admins and coordinators.
 
